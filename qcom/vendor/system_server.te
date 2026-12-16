@@ -1,0 +1,3 @@
+r_dir_file(system_server, sysfs_devfreq)
+r_dir_file(system_server, sysfs_kgsl)
+r_dir_file(system_server, sysfs_scsi_host)
